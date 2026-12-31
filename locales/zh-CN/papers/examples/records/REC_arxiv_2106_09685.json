@@ -1,0 +1,66 @@
+{
+  "paper_id": "arxiv:2106.09685",
+  "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "year": 2021,
+  "authors": [
+    "Edward J. Hu",
+    "Yelong Shen",
+    "Phillip Wallis",
+    "Zeyuan Allen-Zhu",
+    "Yuanzhi Li",
+    "Shean Wang",
+    "Lu Wang",
+    "Weizhu Chen"
+  ],
+  "venue": "arXiv",
+  "arxiv_id": "2106.09685",
+  "doi": "10.48550/arXiv.2106.09685",
+  "source_url": "https://arxiv.org/abs/2106.09685",
+  "domains": [
+    "自然语言处理"
+  ],
+  "tasks": [
+    "参数高效微调"
+  ],
+  "methods": [
+    "LoRA"
+  ],
+  "representations": [
+    "低秩矩阵"
+  ],
+  "datasets": [
+    "GLUE"
+  ],
+  "outputs": [
+    "适配器权重"
+  ],
+  "summary": "冻结预训练权重，用可训练的低秩增量适配任务。",
+  "pdf_status": "link_only",
+  "added_at": "2026-12-31",
+  "updated_at": "2026-12-31",
+  "pdf_url": "",
+  "version": "v2",
+  "tags": [
+    "自然语言处理",
+    "参数高效微调",
+    "低秩矩阵",
+    "LoRA",
+    "GLUE",
+    "适配器权重",
+    "推理延迟"
+  ],
+  "contributions": [
+    "将线性层的更新写成低秩矩阵乘积，固定适配器可在部署前合并。"
+  ],
+  "limitations": [
+    "不同任务在同一批次内使用不同增量，会限制统一合并的使用。"
+  ],
+  "evidence": [
+    {
+      "location": "v2，第 5 页，Practical Benefits and Limitations",
+      "claim": "作者讨论了把增量吸收入原权重后，不同任务的样本难以混批处理。",
+      "source": "https://arxiv.org/pdf/2106.09685v2"
+    }
+  ],
+  "relation_candidates": []
+}

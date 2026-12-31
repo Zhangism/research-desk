@@ -1,0 +1,66 @@
+{
+  "paper_id": "arxiv:2106.09685",
+  "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "year": 2021,
+  "authors": [
+    "Edward J. Hu",
+    "Yelong Shen",
+    "Phillip Wallis",
+    "Zeyuan Allen-Zhu",
+    "Yuanzhi Li",
+    "Shean Wang",
+    "Lu Wang",
+    "Weizhu Chen"
+  ],
+  "venue": "arXiv",
+  "arxiv_id": "2106.09685",
+  "doi": "10.48550/arXiv.2106.09685",
+  "source_url": "https://arxiv.org/abs/2106.09685",
+  "domains": [
+    "natural language processing"
+  ],
+  "tasks": [
+    "parameter-efficient fine-tuning"
+  ],
+  "methods": [
+    "LoRA"
+  ],
+  "representations": [
+    "low-rank matrices"
+  ],
+  "datasets": [
+    "GLUE"
+  ],
+  "outputs": [
+    "adapter weights"
+  ],
+  "summary": "Freezes the pretrained weights and adapts to a task with trainable low-rank updates.",
+  "pdf_status": "link_only",
+  "added_at": "2026-12-31",
+  "updated_at": "2026-12-31",
+  "pdf_url": "",
+  "version": "v2",
+  "tags": [
+    "natural language processing",
+    "parameter-efficient fine-tuning",
+    "low-rank matrices",
+    "LoRA",
+    "GLUE",
+    "adapter weights",
+    "inference latency"
+  ],
+  "contributions": [
+    "Writes the update of a linear layer as a product of low-rank matrices. A fixed adapter can be merged before deployment."
+  ],
+  "limitations": [
+    "Tasks that need different updates within one batch limit the use of a single merged weight."
+  ],
+  "evidence": [
+    {
+      "location": "v2, page 5, Practical Benefits and Limitations",
+      "claim": "The authors discuss that samples from different tasks are hard to mix in one batch after the update is absorbed into the original weights.",
+      "source": "https://arxiv.org/pdf/2106.09685v2"
+    }
+  ],
+  "relation_candidates": []
+}

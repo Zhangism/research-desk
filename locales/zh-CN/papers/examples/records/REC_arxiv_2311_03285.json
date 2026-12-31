@@ -1,0 +1,69 @@
+{
+  "paper_id": "arxiv:2311.03285",
+  "title": "S-LoRA: Serving Thousands of Concurrent LoRA Adapters",
+  "year": 2023,
+  "authors": [
+    "Ying Sheng",
+    "Shiyi Cao",
+    "Dacheng Li",
+    "Coleman Hooper",
+    "Nicholas Lee",
+    "Shuo Yang",
+    "Christopher Chou",
+    "Banghua Zhu",
+    "Lianmin Zheng",
+    "Kurt Keutzer",
+    "Joseph E. Gonzalez",
+    "Ion Stoica"
+  ],
+  "venue": "arXiv",
+  "arxiv_id": "2311.03285",
+  "doi": "10.48550/arXiv.2311.03285",
+  "source_url": "https://arxiv.org/abs/2311.03285",
+  "domains": [
+    "自然语言处理"
+  ],
+  "tasks": [
+    "多适配器并发推理"
+  ],
+  "methods": [
+    "LoRA",
+    "统一分页管理"
+  ],
+  "representations": [
+    "低秩矩阵"
+  ],
+  "datasets": [],
+  "outputs": [
+    "生成序列"
+  ],
+  "summary": "在同一基座模型上调度多个低秩适配器的推理请求。",
+  "pdf_status": "link_only",
+  "added_at": "2026-12-31",
+  "updated_at": "2026-12-31",
+  "pdf_url": "",
+  "version": "v3",
+  "tags": [
+    "自然语言处理",
+    "多适配器并发推理",
+    "低秩矩阵",
+    "LoRA",
+    "统一分页管理",
+    "生成序列",
+    "吞吐量"
+  ],
+  "contributions": [
+    "联合管理适配器与缓存，支持异构适配器请求的批处理。"
+  ],
+  "limitations": [
+    "图 9 在特定模型、设备和请求分布下得到的性能差异不能直接用作通用切换阈值。"
+  ],
+  "evidence": [
+    {
+      "location": "v3，第 3–4 页及图 9",
+      "claim": "作者分析多适配器场景中合并的副本和批处理代价，并比较合并与运行时计算。",
+      "source": "https://arxiv.org/pdf/2311.03285v3"
+    }
+  ],
+  "relation_candidates": []
+}

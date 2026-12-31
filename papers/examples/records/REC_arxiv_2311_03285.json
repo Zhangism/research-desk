@@ -1,0 +1,69 @@
+{
+  "paper_id": "arxiv:2311.03285",
+  "title": "S-LoRA: Serving Thousands of Concurrent LoRA Adapters",
+  "year": 2023,
+  "authors": [
+    "Ying Sheng",
+    "Shiyi Cao",
+    "Dacheng Li",
+    "Coleman Hooper",
+    "Nicholas Lee",
+    "Shuo Yang",
+    "Christopher Chou",
+    "Banghua Zhu",
+    "Lianmin Zheng",
+    "Kurt Keutzer",
+    "Joseph E. Gonzalez",
+    "Ion Stoica"
+  ],
+  "venue": "arXiv",
+  "arxiv_id": "2311.03285",
+  "doi": "10.48550/arXiv.2311.03285",
+  "source_url": "https://arxiv.org/abs/2311.03285",
+  "domains": [
+    "natural language processing"
+  ],
+  "tasks": [
+    "concurrent multi-adapter inference"
+  ],
+  "methods": [
+    "LoRA",
+    "unified paging"
+  ],
+  "representations": [
+    "low-rank matrices"
+  ],
+  "datasets": [],
+  "outputs": [
+    "generated sequences"
+  ],
+  "summary": "Schedules inference requests for many low-rank adapters on one shared base model.",
+  "pdf_status": "link_only",
+  "added_at": "2026-12-31",
+  "updated_at": "2026-12-31",
+  "pdf_url": "",
+  "version": "v3",
+  "tags": [
+    "natural language processing",
+    "concurrent multi-adapter inference",
+    "low-rank matrices",
+    "LoRA",
+    "unified paging",
+    "generated sequences",
+    "throughput"
+  ],
+  "contributions": [
+    "Manages adapters and cache together and supports batching of requests with different adapters."
+  ],
+  "limitations": [
+    "The performance difference in Figure 9 holds for a specific model, device and request distribution and is not a general switching threshold."
+  ],
+  "evidence": [
+    {
+      "location": "v3, pages 3–4 and Figure 9",
+      "claim": "The authors analyse the cost of merged copies and batching with many adapters, and compare merging with computation at run time.",
+      "source": "https://arxiv.org/pdf/2311.03285v3"
+    }
+  ],
+  "relation_candidates": []
+}

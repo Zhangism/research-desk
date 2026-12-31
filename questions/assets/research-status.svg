@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="222" viewBox="0 0 1320 222" role="img">
+<title>From a real task to a controlled experiment</title><desc>Start from a real task and find where current methods fall short or which cases nobody has covered. Check prior work in the paper library, state the question, take usable ideas from the knowledge base, design the method and revise it after controlled experiments.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#dfe1dc"/></pattern></defs>
+<rect width="1320" height="222" rx="15" fill="#fcfbf6"/><rect width="1320" height="222" rx="15" fill="url(#grid)"/>
+<g transform="translate(88 86) rotate(-6)">
+<path d="M-3 -38 C48 -40 52 37 2 38 C-48 40 -52 -35 -3 -38Z" stroke="#24364d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="#deebff" />
+<path d="M2 -25 C36 -23 31 25 0 25 C-33 24 -34 -27 2 -25Z" stroke="#24364d" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="#fffefa" />
+<path d="M-1 -12 C16 -12 16 13 0 12 C-16 12 -15 -10 -1 -12Z" stroke="#24364d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="#a5c9ff" />
+<path d="M0 0 Q28 -23 44 -37" stroke="#24364d" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M25 -21 L26 -34 L41 -45 L39 -32 L52 -31 L38 -20Z" stroke="#24364d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="#ffcc86" />
+</g>
+<text x="88" y="172" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle" font-size="25" fill="#1d3046" >Real task</text>
+<path d="M144 109 C185 112 173 62 226 62" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(226 62) rotate(-4)">
+<path d="M-11 -6.82 Q-6.050000000000001 -3.52 0 0 L-11 6.050000000000001" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<path d="M144 109 C188 110 172 162 226 162" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(226 162) rotate(2)">
+<path d="M-11 -6.82 Q-6.050000000000001 -3.52 0 0 L-11 6.050000000000001" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<path d="M252 74 Q330 77 425 72" stroke="#bad6ff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="339" y="71" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle" font-size="23" fill="#1d3046" >Method limits</text>
+<path d="M241 174 Q341 169 435 172" stroke="#bad6ff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="339" y="171" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle" font-size="23" fill="#1d3046" >Uncovered cases</text>
+<path d="M456 61 C500 60 489 114 516 114" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M456 162 C499 162 490 114 516 114 Q526 114 536 114" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(536 114) rotate(0)">
+<path d="M-11 -6.82 Q-6.050000000000001 -3.52 0 0 L-11 6.050000000000001" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<g transform="translate(628 115) rotate(-2)">
+<path d="M-76 -28 Q-1 -32 75 -27 L76 32 Q1 35 -77 33Z" stroke="#24364d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="#e1e4dc" />
+<path d="M-81 -32 Q0 -36 71 -31 L70 28 Q0 32 -80 27Z" stroke="#24364d" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="#fffefa" />
+<path d="M-83 -30 Q-62 -31 -38 -31 M-78 30 L-26 30" stroke="#24364d" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<path d="M565.5 127 q54.05 -3 115 -3" stroke="#bad6ff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="623" y="126" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle" font-size="27" fill="#1d3046" >Question</text>
+<path d="M720 115 Q759 109 795 114" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(795 114) rotate(4)">
+<path d="M-11 -6.82 Q-6.050000000000001 -3.52 0 0 L-11 6.050000000000001" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<path d="M821.5 127 q54.05 -3 115 -3" stroke="#abe3d4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="879" y="126" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle" font-size="27" fill="#1d3046" >Method</text>
+<path d="M962 115 Q1045 109 1119 115" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(1119 115) rotate(3)">
+<path d="M-11 -6.82 Q-6.050000000000001 -3.52 0 0 L-11 6.050000000000001" stroke="#24364d" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<path d="M1147.5 127 q54.05 -3 115 -3" stroke="#ffce94" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="1206" y="126" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="600" text-anchor="middle" font-size="24" fill="#1d3046" >Experiment</text>
+<path d="M1267 96 L1279 85 M1261 89 Q1264 82 1264 76 M1272 105 L1285 101" stroke="#c65b28" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="621" y="38" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="500" text-anchor="middle" font-size="21" fill="#315cb6" >Papers · prior work</text>
+<text x="878" y="38" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="500" text-anchor="middle" font-size="21" fill="#00776a" >Knowledge · usable ideas</text>
+<path d="M622 49 Q619 63 622 74" stroke="#315cb6" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(622 74) rotate(89)">
+<path d="M-9 -5.58 Q-4.95 -2.88 0 0 L-9 4.95" stroke="#315cb6" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<path d="M879 49 Q881 71 879 89" stroke="#00776a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(879 89) rotate(92)">
+<path d="M-9 -5.58 Q-4.95 -2.88 0 0 L-9 4.95" stroke="#00776a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<path d="M1207 143 C1205 183 1181 185 1131 185" stroke="#c65b28" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="7 7"/>
+<text x="1041" y="192" font-family="Inter, Arial, Helvetica, sans-serif" font-weight="500" text-anchor="middle" font-size="22" fill="#97461e" >Revise</text>
+<path d="M956 185 C903 185 880 177 880 145" stroke="#c65b28" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="7 7"/>
+<g transform="translate(880 145) rotate(-94)">
+<path d="M-9 -5.58 Q-4.95 -2.88 0 0 L-9 4.95" stroke="#c65b28" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+</svg>

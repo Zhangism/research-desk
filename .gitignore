@@ -1,0 +1,9 @@
+# Local working material stays outside the distributable examples.
+**/workspace/
+**/private/
+**/.env
+**/.env.*
+**/*.pdf
+**/*.pem
+**/.DS_Store
+**/~$*
